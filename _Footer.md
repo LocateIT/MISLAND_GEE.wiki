@@ -1,1 +1,0 @@
-![Footer Image](https://www.google.com/url?sa=i&url=https%3A%2F%2Fclarknow.clarku.edu%2F2020%2F04%2F21%2Fsustainable-clark-celebrates-50-years-of-earth-day%2F&psig=AOvVaw0X2_z48VHb9PNsirJHyTgE&ust=1625562050700000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCPiNz9bIy_ECFQAAAAAdAAAAABAI)
