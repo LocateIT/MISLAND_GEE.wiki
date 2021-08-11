@@ -8,4 +8,4 @@ To compute the state:
 compute the mean only.
 5. Compute the z statistics by subtracting the mean of the first 12 years from the mean of the last three years, divided by the standard deviation from the first 12 years divided by squareroot of 3.
 6. Classify the z scores using the thresholds described below
-![state flowdiagram](https://raw.githubusercontent.com/LocateIT/MISLAND_GEE/main/Untitled%20Diagram.png)
+![classification](https://raw.githubusercontent.com/LocateIT/MISLAND_GEE/main/classification.png)
