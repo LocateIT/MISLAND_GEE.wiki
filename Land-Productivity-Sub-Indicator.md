@@ -70,5 +70,10 @@ The order of selection to compute the trend would be as follows _Selelct SDG 15.
 
 <span align='center'><a href="url"><img src="https://raw.githubusercontent.com/LocateIT/MISLAND_GEE/main/mislandstate.png" text-align='center !important' height='387' width='424'></span>
 
+## Productivity Performance
+Productivity Performance indicates the level of local plant productivity relative to other regions with similar productivity potential.
+
+
+
 
 
